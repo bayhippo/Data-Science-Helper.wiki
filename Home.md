@@ -180,3 +180,5 @@ If you draw scatterplots of these features you can see these categorical feature
 
 
 * **Total Number of Functions:** 11
+
+* **You can see a example for this library:** https://www.kaggle.com/mrhippo/house-price-prediction-and-analysis-with-dsh
