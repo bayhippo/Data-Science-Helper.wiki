@@ -174,3 +174,4 @@ If you draw scatterplots of these features you can see these categorical feature
     * Value Type: String
 * Return: No return
 * **Example:**
+<img src = "https://github.com/bayhippo/Data-Science-Helper/blob/master/DataScienceHelper_Images/function_example1.png?raw=true" />
