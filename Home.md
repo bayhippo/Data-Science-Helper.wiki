@@ -35,7 +35,7 @@ if a column's NaN values percentage is bigger than that, fuction drops that colu
 if user sets this parameter to 'False' then it disables all dropping operations. 
     * Current value: True 
     * Value Type: Boolean,
-* Return: Data, if user sets dropping to 'True' then funct,on returns data and droped columns. 
+* Return: Data, if user sets dropping to 'True' then function returns data and droped columns. 
 
 
 ### fill_nan_categorical()
