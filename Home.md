@@ -13,12 +13,14 @@
 
 # Function Descriptions
 
-* what_is_DSH(): Explains what Data Science Helper library is. 
+### what_is_DSH()
+* Description: Explains what Data Science Helper library is. 
 * Parameters: No parameters
 * Return: No return 
        
 
-* nan_value_vis_and_dropping(): Visualizes NaN value percentages of columns and 
+### nan_value_vis_and_dropping()
+* Description: Visualizes NaN value percentages of columns and 
 if user wants, it can drop columns according to a threshold. 
 * Parameters: 
 1. data: Which data fucntion is going to use 
@@ -36,7 +38,8 @@ if user sets this parameter to 'False' then it disables all dropping operations.
 * Return: Data, if user sets dropping to 'True' then funct,on returns data and droped columns. 
 
 
-* fill_nan_categorical(): Fills NaN values of categorical columns with column's most frequent value 
+### fill_nan_categorical()
+* Description: Fills NaN values of categorical columns with column's most frequent value 
 and prints information about the feature. 
 * Parameters: 
 1. data: Which data fucntion is going to use. 
@@ -50,7 +53,8 @@ then it disables printings.
 * Return: Data 
 
 
-* fill_nan_numeric(): Fills NaN values of numeric columns with column's mean value and prints information about the feature. 
+### fill_nan_numeric()
+* Description: Fills NaN values of numeric columns with column's mean value and prints information about the feature. 
 * Parameters: 
 1. data: Which data fucntion is going to use. 
     * Value Type: Pandas dataframe 
@@ -63,7 +67,8 @@ then it disables printings.
 * Return: Data 
 
 
-* show_kdeplot(): Shows kernel denstiy estimation plots of numeric features, 
+### show_kdeplot()
+* Description: Shows kernel denstiy estimation plots of numeric features, 
 if feature has values that are less than 1 then it uses distplot. 
 * Parameters: 
 1. data: Which data fucntion is going to use. 
@@ -73,7 +78,8 @@ if feature has values that are less than 1 then it uses distplot.
 * Return: No return 
 
 
-* show_boxplot(): Shows boxplots of numeric features. 
+### show_boxplot()
+* Description: Shows boxplots of numeric features. 
 * Parameters: 
 1. data: Which data fucntion is going to use.
     * Value Type: Pandas dataframe 
@@ -82,7 +88,8 @@ if feature has values that are less than 1 then it uses distplot.
 * Return: Data 
 
 
-* boxcox_skewed_data(): Applies 'boxcox' transformation to skewed data according to a threshold. 
+### boxcox_skewed_data()
+* Description: Applies 'boxcox' transformation to skewed data according to a threshold. 
 * Parameters: 
 1. data: Which data fucntion is going to use. 
     * Value Type: Pandas dataframe 
@@ -95,7 +102,8 @@ if feature contains values that are less than 1 then function skips them.
 * Return: Data 
 
 
-* show_sklearn_model_results(): Draws a lineplot and shows results of a machine learning model's scores 
+### show_sklearn_model_results()
+* Description: Draws a lineplot and shows results of a machine learning model's scores 
 according to a model's parameter values. 
 * Parameters: 
 1. test_scores: List of test scores of model. 
@@ -119,7 +127,8 @@ then it disables printing operations.
 * Return: Best parameter value
 
 
-* find_correlated_features(): Finds a feature's correlation with others and plots it.
+### find_correlated_features()
+* Description: Finds a feature's correlation with others and plots it.
 * Parameters:
 1. data: Which data fucntion is going to use.
     * Value Type: Pandas dataframe
@@ -133,7 +142,8 @@ then it disables printing operations.
 * Return: Data, dropped features
 
 
-* outlier_detector(): Detects outliers using scikitlearn's LocalOutlierFactor function and plots results according to 2 features that user chose. 
+### outlier_detector()
+* Description: Detects outliers using scikitlearn's LocalOutlierFactor function and plots results according to 2 features that user chose. 
 The indicators that plot shows are data points(black), outlier scores(blue circle) and outliers(red).
 * Parameters:
 1. data: Which data fucntion is going to use.
@@ -152,7 +162,8 @@ The indicators that plot shows are data points(black), outlier scores(blue circl
 * Return: x(data), outlier scores
 
 
-* find_numericlike_categorical_features(): This function's purpose is to find features that seems like numeric but categorical in real. For example number of rooms of a house seems like a numeric feature but in reality if you think it as a categorical feature  you will probably get better results. 
+### find_numericlike_categorical_features()
+* Description: This function's purpose is to find features that seems like numeric but categorical in real. For example number of rooms of a house seems like a numeric feature but in reality if you think it as a categorical feature  you will probably get better results. 
 If you draw scatterplots of these features you can see these categorical features.
 * Parameters:
 1. data: Which data fucntion is going to use.
