@@ -159,4 +159,6 @@ If you draw scatterplots of these features you can see these categorical feature
     * Value Type: Pandas dataframe
 1. features: List of data features.
     * Value Type: List
-1. filter_feature: 
+1. filter_feature: A feature that chose by user for comparison(this feature should be a feature that has big variance and standard deviation). 
+    * Value Type: String
+* Return: No return
