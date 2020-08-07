@@ -161,7 +161,7 @@ The indicators that plot shows are data points(black), outlier scores(blue circl
 1. plotting: The parameter for showing outlier detector plot.
     * Value Type: Boolean
     * Current Value: True
-* Return: x(data), outlier scores
+* Return: Data, outlier scores
 
 
 ### find_numericlike_categorical_features()
@@ -178,6 +178,8 @@ If you draw scatterplots of these features you can see these categorical feature
 * **Example:**
 <img src = "https://github.com/bayhippo/Data-Science-Helper/blob/master/DataScienceHelper_Images/function_example1.png?raw=true" />
 
+### numeric_features_as_5_classes()
+* Description: 
 
 * **Total Number of Functions:** 11
 
