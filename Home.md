@@ -179,8 +179,27 @@ If you draw scatterplots of these features you can see these categorical feature
 <img src = "https://github.com/bayhippo/Data-Science-Helper/blob/master/DataScienceHelper_Images/function_example1.png?raw=true" />
 
 ### numeric_features_as_5_classes()
-* Description: 
+* Description: This function takes a numerical feature and adds a new columns to the dataset according to the feature's mean and 3 standard deviation levels. First finds the mean and standard deviation of the feature. Then seperates the feeature to 5 classes. First labels values that are less than mean as 0, then leabels values that are higher than mean but less than mean + std as 1 and goes like that until the 4 label. In 4 label function labels all values that are bigger than mean + 3std as 4.
+* Note: Label values' types are string. 
+* Parameters:
+1. data: Which data fucntion is going to use.
+    * Value Type: Pandas dataframe
+1. features: List of data features.
+    * Value Type: List
+* Return: Data
 
-* **Total Number of Functions:** 11
+###  categorical_features_as_binary()
+* Description: This function takes a categorical feature and adds a new column to data according to the feature's most frequent value. To do that function finds the most frequent value and labels the values that are same with most frequent value as 1 and others as 0. 
+* Parameters:
+1. data: Which data fucntion is going to use.
+    * Value Type: Pandas dataframe
+1. features: List of data features.
+    * Value Type: List
+* Return: Data
 
-* **You can see a example for this library:** https://www.kaggle.com/mrhippo/house-price-prediction-and-analysis-with-dsh
+
+* **Total Number of Functions:** 13
+
+* **You can see some examples for this library:** 
+* https://www.kaggle.com/mrhippo/house-price-prediction-and-analysis-with-dsh
+* https://www.kaggle.com/mrhippo/titanic-prediction-and-analysis-with-dsh
