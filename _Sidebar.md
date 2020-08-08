@@ -18,4 +18,6 @@
 * find_correlated_features
 * outlier_detector
 * find_numericlike_categorical_features
-* **Number of Functions:** 11
+* numeric_features_as_5_classes
+*
+* **Number of Functions:** 13
