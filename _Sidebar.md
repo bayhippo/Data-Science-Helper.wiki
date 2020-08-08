@@ -19,5 +19,5 @@
 * outlier_detector
 * find_numericlike_categorical_features
 * numeric_features_as_5_classes
-*
+* categorical_features_as_binary
 * **Number of Functions:** 13
